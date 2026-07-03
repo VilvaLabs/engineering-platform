@@ -1,4 +1,4 @@
-# Engineering Platform
+# Project Atlas
 
 > Flagship engineering platform of **Vilva Labs**.
 
@@ -6,7 +6,7 @@
 
 ## 🚀 Vision
 
-Engineering Platform is a production-grade full-stack application built to demonstrate modern software engineering practices, cloud deployment, DevOps, monitoring, and scalable architecture.
+Project Atlas is the flagship engineering platform of Vilva Labs, designed as a scalable full-stack application that demonstrates modern software engineering, cloud-native architecture, DevOps practices, and enterprise-grade backend development.
 
 ---
 
